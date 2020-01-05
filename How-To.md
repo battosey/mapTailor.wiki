@@ -9,8 +9,7 @@
 _[Tutorial](https://www.youtube.com/watch?v=rI9y5wnLEGs) on Youtube._
 
 1. Drag&drop image files into Map Tailor
-2. Adjust their size in the image details window
-2.1 You can open the image details for an image by clicking on it in the listbox on the left
+2. Adjust their size in the image details window. You can open the image details for an image by clicking on it in the listbox on the left
 3. Play around with the values and don't forget to hit "Apply" (or simply press the enter key) to apply the changes to the image.
 4. You can also open the image matching window for a map image in the image details
 5. Export your map
