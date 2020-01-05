@@ -1,5 +1,5 @@
 ## The Image Details Window
-
+The image details of a map image can be opened by clicking on the image in the listbox on the left of the [Main Window](https://github.com/battosey/mapTailor/wiki/Main-Window).
 ![](https://i.imgur.com/thVoXBP.png)
 
 ### Min Zoom Level
@@ -21,7 +21,7 @@ Transparency of this image on the map. Can be enabled/disabled with the checkbox
 Images with a higher priority are drawn upon images with lower priority. Put this value up if the image keeps disappearing below others.
 
 ### Match
-Opens the Image Matching window.
+Opens the [Image Matching Window](https://github.com/battosey/mapTailor/wiki/Image-Matching-Window).
 
 ### Apply
 Applies all changes to the image. Can be triggered by pressing the **Enter** key.
