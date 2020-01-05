@@ -18,4 +18,4 @@ When a point mode is entered, you can click on the connected image with your mou
 - Target Point 2 should match the same position as Ref Point 2
 
 ### Confirm
-After all four points are set, you can confirm the matching to apply the transformation to the target image. You will then return to the [Image Details Window](https://github.com/battosey/mapTailor/wiki/Image-Details-Window).
+After all four points are set, you can confirm the matching process to apply the transformation to the target image. You will then return to the [Image Details Window](https://github.com/battosey/mapTailor/wiki/Image-Details-Window).
