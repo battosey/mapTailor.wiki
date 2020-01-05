@@ -6,7 +6,7 @@
 
 ![](https://media.giphy.com/media/jP4LdxgEuC3VjFnnO9/giphy.gif)
 
-_[Tutorial](https://www.youtube.com/watch?v=rI9y5wnLEGs) on Youtube._
+[Demo video](https://www.youtube.com/watch?v=rI9y5wnLEGs) on Youtube.
 
 1. Drag&drop image files into [Map Tailor](https://github.com/battosey/mapTailor/wiki/Main-Window)
 2. Adjust their size in the [image details window](https://github.com/battosey/mapTailor/wiki/Image-Details-Window). You can open the image details for an image by clicking on it in the listbox on the left
