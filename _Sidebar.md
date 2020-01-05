@@ -1,0 +1,5 @@
+* [Home](https://github.com/battosey/mapTailor/wiki)
+* [Main Window](https://github.com/battosey/mapTailor/wiki/Main-Window)
+* [Image Details Window](https://github.com/battosey/mapTailor/wiki/Image-Details-Window)
+* [Image Matching Window](https://github.com/battosey/mapTailor/wiki/Image-Matching-Window)
+* [Export](https://github.com/battosey/mapTailor/wiki/Export)
