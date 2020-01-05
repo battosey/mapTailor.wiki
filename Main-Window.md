@@ -10,7 +10,7 @@ All images in the project are listed here. They are prefixed with their [minZoom
 
 ### The Preview Map
 Shows a preview of your map as it will look like after exporting.
-**Controls**
+
 - Click+move your mouse on the map to pan
 - Zoom with the mouse wheel to zoom in/out. The max/min zoom can be changed in the preview settings on the right
 
