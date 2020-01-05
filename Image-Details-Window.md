@@ -1,5 +1,6 @@
 ## The Image Details Window
 The image details of a map image can be opened by clicking on the image in the listbox on the left of the [Main Window](https://github.com/battosey/mapTailor/wiki/Main-Window).
+
 ![](https://i.imgur.com/thVoXBP.png)
 
 ### Min Zoom Level
