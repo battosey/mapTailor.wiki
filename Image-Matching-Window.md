@@ -3,7 +3,7 @@ Helper tool to easily match an image into the world map with the help of a refer
 ![](https://i.imgur.com/1Smxq6Z.jpg)
 
 ### Prerequisites
-You need at least one more image for this to work (the reference image).
+You need at least one more image for this to work (=> a target and a reference image).
 
 ### Reference Image
 Select the reference image in the dropdown above the second image. The target image will be matched upon this one.
