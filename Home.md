@@ -6,6 +6,8 @@
 
 [Demo video](https://www.youtube.com/watch?v=rI9y5wnLEGs) on Youtube.
 
+[Example map](https://map-talor-example.netlify.com/)
+
 ### How To
 1. Drag&drop image files into [Map Tailor](https://github.com/battosey/mapTailor/wiki/Main-Window)
 2. Adjust their size in the [image details window](https://github.com/battosey/mapTailor/wiki/Image-Details-Window). You can open the image details for an image by clicking on it in the listbox on the left
