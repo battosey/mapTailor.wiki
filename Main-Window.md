@@ -12,7 +12,13 @@ All images in the project are listed here. They are prefixed with their [minZoom
 Shows a preview of your map as it will look like after exporting.
 **Controls**
 - Click+move your mouse on the map to pan
-- Zoom with the mouse wheel to zoom in/out
+- Zoom with the mouse wheel to zoom in/out. The max/min zoom can be changed in the preview settings on the right
 
 ### Remove Selected Image
 Removes the image that is currently selected in the listbox from the project.
+
+### Status Bar
+The status bar shows some useless stuff as well as the **current zoom level** of the preview map, the mouse cursor **screen coordinates** and **map coordinates**.
+
+### Export
+Opens the [settings for exporting](https://github.com/battosey/mapTailor/wiki/Export).
