@@ -6,7 +6,7 @@
 
 [Demo video](https://www.youtube.com/watch?v=rI9y5wnLEGs) on Youtube.
 
-[Example map](https://map-talor-example.netlify.com/)
+[Example map](https://map-tailor-example.netlify.com/)
 
 ### How To
 1. Drag&drop image files into [Map Tailor](https://github.com/battosey/mapTailor/wiki/Main-Window)
