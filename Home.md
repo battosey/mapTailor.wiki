@@ -4,6 +4,8 @@
 
 ![](https://media.giphy.com/media/jP4LdxgEuC3VjFnnO9/giphy.gif)
 
+Map Tailor is a helper tool to create interactive maps out of already existing map files (e.g. created by [Wonderdraft](https://www.wonderdraft.net/)).
+
 [Demo video](https://www.youtube.com/watch?v=rI9y5wnLEGs) on Youtube.
 
 [Example map](https://map-tailor-example.netlify.com/)
