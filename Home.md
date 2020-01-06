@@ -10,7 +10,7 @@ Map Tailor is a helper tool to create interactive maps out of already existing m
 
 [Example map](https://map-tailor-example.netlify.com/)
 
-### How To
+## How To
 1. Drag&drop image files into [Map Tailor](https://github.com/battosey/mapTailor/wiki/Main-Window)
 2. Adjust their size in the [image details window](https://github.com/battosey/mapTailor/wiki/Image-Details-Window). You can open the image details for an image by clicking on it in the listbox on the left
 3. Play around with the values and don't forget to hit "Apply" (or simply press the enter key) to apply the changes to the image
@@ -19,6 +19,21 @@ Map Tailor is a helper tool to create interactive maps out of already existing m
 6. Upload your exported files to your webserver
 7. Done!
 
-### Support or Contact
+## Planned for coming releases
 
-Having trouble with Map Tailor? Check out the [Discord Server](https://discord.gg/AUXDqn3) and we’ll help you sort it out.
+### New Features
+- Map Layers
+- Place custom interactive markers for POIs on the map
+- .maproj file association (open Map Tailor by clicking on a project file)
+- JPG export (= smaller filesizes, faster image loading, loss of transparency)
+
+### Improvements
+- Smoother zooming
+- Resizable window
+- Improved HTML export
+- Slider instead of arrow-input field for opacity in image details
+- Dark theme?
+
+### Bugfixes
+- Fix preview zoom levels not working as intended
+- Fix export status window freeze when exporting > zoom[8]
