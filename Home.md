@@ -3,6 +3,7 @@
 **Download** the [latest version 1.0.1](https://raw.githubusercontent.com/battosey/mapTailor/master/releases/MapTailor_v1-0-1.zip) and get started. _[[Changelog]](#changelog)_
 
 ![](https://media.giphy.com/media/jP4LdxgEuC3VjFnnO9/giphy.gif)
+
 ![](https://media.giphy.com/media/PnsLpith5zNYYExRYA/giphy.gif)
 
 Map Tailor is a helper tool to create zoomable, interactive maps out of already existing images (e.g. created by [Wonderdraft](https://www.wonderdraft.net/)) that can be displayed on a website.
@@ -33,6 +34,7 @@ Map Tailor is a helper tool to create zoomable, interactive maps out of already 
 - Dark theme?
 
 <a name="changelog"/>
+
 ## Changelog v1.0.1
 ### New Features
 * Added "Check for updates on launch" option that is enabled by default
