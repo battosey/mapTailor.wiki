@@ -41,7 +41,7 @@ Map Tailor is a helper tool to create zoomable, interactive maps out of already 
 * Added possibility to only export html
 * Added possibility to close the export settings dialog without discarding setting changes
 * You can now export tiles as jpg
-* You can now chose to not overwrite exsting files when exporting
+* You can now choose to not overwrite exsting files when exporting
 * Added a "Reset View" button that resets the preview map to its original view
 ### Improvements
 * Slightly improved performance when exporting a lot of tiles
