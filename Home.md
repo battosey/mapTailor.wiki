@@ -11,7 +11,7 @@ Map Tailor is a helper tool to create zoomable, interactive maps out of already 
 
 [Demo video](https://www.youtube.com/watch?v=rI9y5wnLEGs) | [Example map](https://map-tailor-example.netlify.com/)
 
-## How To
+## Quick How-To
 1. Drag&drop image files into [Map Tailor](https://github.com/battosey/mapTailor/wiki/Main-Window)
 2. Adjust their size in the [image details window](https://github.com/battosey/mapTailor/wiki/Image-Details-Window). You can open the image details for an image by clicking on it in the listbox on the left
 3. Play around with the values and don't forget to hit "Apply" (or simply press the enter key) to apply the changes to the image
