@@ -5,7 +5,7 @@
 ![](https://i.imgur.com/GnciMzt.png) | ![](https://github.com/battosey/mapTailor/raw/master/example/zoom-map-example.gif)
 ------------ | -------------
 
-![](https://i.imgur.com/GnciMzt.png) ![](https://github.com/battosey/mapTailor/raw/master/example/zoom-map-example.gif)
+![](https://i.imgur.com/GnciMzt.png)![](https://github.com/battosey/mapTailor/raw/master/example/zoom-map-example.gif)
 
 Map Tailor is a helper tool to create zoomable, interactive maps out of already existing images (e.g. created by [Wonderdraft](https://www.wonderdraft.net/)) that can be displayed on a website.
 
