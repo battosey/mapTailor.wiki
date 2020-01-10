@@ -4,7 +4,7 @@
 
 ![](https://media.giphy.com/media/jP4LdxgEuC3VjFnnO9/giphy.gif)
 
-![](https://media.giphy.com/media/PnsLpith5zNYYExRYA/giphy.gif)
+![](https://media.giphy.com/media/Z9iOYwTvvPBqVRaXKe/giphy.gif)
 
 Map Tailor is a helper tool to create zoomable, interactive maps out of already existing images (e.g. created by [Wonderdraft](https://www.wonderdraft.net/)) that can be displayed on a website.
 
