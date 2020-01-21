@@ -30,7 +30,7 @@ Map Tailor is a helper tool to create zoomable, interactive maps out of already 
 * Added a "Fit" button into the image details window that auto-centers and auto-scales the image to match the world bounds
 * A red rectangle is drawn around the map bounds. Everything outside the box will not be exported! (can be hidden in settings)
 ### Bugfixes
-* Fixed a bug in the exporting algorith that resulted in missing tiles
+* Fixed a bug in the exporting algorithm that resulted in missing tiles
 * Fixed controls in the preview map not working as desired
 
 ## Changelog v1.0.1
