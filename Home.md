@@ -1,6 +1,6 @@
 ## Welcome to Map Tailor!
 
-**Download** the [latest version 1.0.1](https://raw.githubusercontent.com/battosey/mapTailor/master/releases/MapTailor_v1-0-1.zip) and get started. _[[Changelog]](#changelog)_
+**Download** the [latest version 1.0.2](https://raw.githubusercontent.com/battosey/mapTailor/master/releases/MapTailor_v1-0-2.zip) and get started. _[[Changelog]](#changelog)_
 
 ![](https://i.imgur.com/GnciMzt.png) | ![](https://github.com/battosey/mapTailor/raw/master/example/zoom-map-example.gif)
 ------------ | -------------
@@ -23,6 +23,15 @@ Map Tailor is a helper tool to create zoomable, interactive maps out of already 
 [What's planned for the future?](https://github.com/battosey/mapTailor/projects)
 
 <a name="changelog"/>
+
+## Changelog v1.0.2
+### Improvements
+* Imported images will now be auto-centered and auto-scaled into the world (can be disabled in settings)
+* Added a "Fit" button into the image details window that auto-centers and auto-scales the image to match the world bounds
+* A red rectangle is drawn around the map bounds. Everything outside the box will not be exported! (can be hidden in settings)
+### Bugfixes
+* Fixed a bug in the exporting algorith that resulted in missing tiles
+* Fixed controls in the preview map not working as desired
 
 ## Changelog v1.0.1
 ### New Features
